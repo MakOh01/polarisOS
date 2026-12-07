@@ -1,5 +1,7 @@
 # Polaris OS
 
+[![Build latest ISO](https://img.shields.io/badge/Build%20latest%20ISO-Click%20to%20build-00a8e8?style=for-the-badge)](https://github.com/MakOh01/polarisOS/actions/workflows/build-polaris.yml)
+
 Polaris OS is a Debian-based Linux distribution built around KDE Plasma. It is designed as a practical desktop and live environment with broad hardware and Wi-Fi support, a graphical installer, and a familiar set of everyday applications.
 
 ## What is included
@@ -97,8 +99,6 @@ Only change `SUITE` to a Debian release supported by your installed version of `
 
 No Linux machine is required to build Polaris OS.
 
-Push the repository to GitHub and use the included workflow under:
+Click the **Build latest ISO** badge at the top of this README, then choose **Run workflow**. The workflow also runs automatically whenever changes are pushed to `main`.
 
-**Actions → Build Polaris ISO**
-
-When the build finishes successfully, download the **Polaris-OS-amd64** artifact. It contains the generated ISO and its SHA256 checksum.
+When the build finishes successfully, download the **Polaris-OS-amd64** artifact. It contains the generated ISO and its SHA256 checksum. Artifacts are retained for 14 days, so download the ZIP and keep a local copy.
