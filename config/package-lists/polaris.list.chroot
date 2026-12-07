@@ -13,6 +13,7 @@ network-manager
 network-manager-openvpn
 plasma-nm
 systemsettings
+kscreen
 konsole
 dolphin
 kate
